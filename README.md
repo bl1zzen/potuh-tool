@@ -1,2 +1,12 @@
-# potuh-tool
-Simple CLI utility to check if you are root with little ASCII tux :) 
+# potuh
+
+Минималистичная CLI-утилита для Debian: выводит ASCII-пингвина и проверяет, запущена ли команда от `root` или через `sudo`.
+
+```text
+    .--.
+   |o_o |
+   |:_/ |
+  //   \ \
+ (|     | )
+/'\_   _/`\
+\___)=(___/
